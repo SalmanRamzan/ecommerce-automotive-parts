@@ -1,0 +1,255 @@
+{
+  "folder": "AutomotiveParts",
+  "slug": "automotive-parts",
+  "brand": "TORQUE",
+  "niche": "Automotive parts",
+  "slogan": "Built for the road ahead.",
+  "line": "Parts, care, and essentials for every drive.",
+  "about": "Torque is a fictional automotive supply store for drivers who care about fit, finish, and the journey.",
+  "tone": "tech",
+  "colors": [
+    "#eef0f1",
+    "#172128",
+    "#e35f43",
+    "#d9dfe2"
+  ],
+  "hero": "/media/hero.jpg",
+  "categories": [
+    {
+      "name": "Car Care",
+      "slug": "car-care",
+      "image": "/media/category-0.svg",
+      "description": "Explore our car care edit."
+    },
+    {
+      "name": "Tools",
+      "slug": "tools",
+      "image": "/media/category-1.svg",
+      "description": "Explore our tools edit."
+    },
+    {
+      "name": "Lighting",
+      "slug": "lighting",
+      "image": "/media/category-2.svg",
+      "description": "Explore our lighting edit."
+    },
+    {
+      "name": "Interior",
+      "slug": "interior",
+      "image": "/media/category-3.svg",
+      "description": "Explore our interior edit."
+    },
+    {
+      "name": "Parts",
+      "slug": "parts",
+      "image": "/media/category-4.svg",
+      "description": "Explore our parts edit."
+    },
+    {
+      "name": "Accessories",
+      "slug": "accessories",
+      "image": "/media/category-5.svg",
+      "description": "Explore our accessories edit."
+    }
+  ],
+  "products": [
+    {
+      "name": "Ceramic Wash Kit",
+      "slug": "ceramic-wash-kit",
+      "category": "car-care",
+      "price": 58,
+      "oldPrice": 70,
+      "badge": "Best seller",
+      "image": "/media/product-0.svg",
+      "description": "A considered ceramic wash kit for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Microfibre Detail Set",
+      "slug": "microfibre-detail-set",
+      "category": "car-care",
+      "price": 29,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-1.svg",
+      "description": "A considered microfibre detail set for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Compact Tool Roll",
+      "slug": "compact-tool-roll",
+      "category": "tools",
+      "price": 79,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-2.svg",
+      "description": "A considered compact tool roll for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Precision Socket Kit",
+      "slug": "precision-socket-kit",
+      "category": "tools",
+      "price": 119,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-3.svg",
+      "description": "A considered precision socket kit for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "LED Headlight Pair",
+      "slug": "led-headlight-pair",
+      "category": "lighting",
+      "price": 89,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-4.svg",
+      "description": "A considered led headlight pair for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Ambient Cabin Lights",
+      "slug": "ambient-cabin-lights",
+      "category": "lighting",
+      "price": 39,
+      "oldPrice": 47,
+      "badge": "Best seller",
+      "image": "/media/product-5.svg",
+      "description": "A considered ambient cabin lights for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "All-Weather Floor Mats",
+      "slug": "all-weather-floor-mats",
+      "category": "interior",
+      "price": 99,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-6.svg",
+      "description": "A considered all-weather floor mats for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Seat Organizer",
+      "slug": "seat-organizer",
+      "category": "interior",
+      "price": 28,
+      "oldPrice": null,
+      "badge": "New",
+      "image": "/media/product-7.svg",
+      "description": "A considered seat organizer for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Performance Air Filter",
+      "slug": "performance-air-filter",
+      "category": "parts",
+      "price": 64,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-8.svg",
+      "description": "A considered performance air filter for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Brake Pad Set",
+      "slug": "brake-pad-set",
+      "category": "parts",
+      "price": 129,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-9.svg",
+      "description": "A considered brake pad set for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Magnetic Phone Mount",
+      "slug": "magnetic-phone-mount",
+      "category": "accessories",
+      "price": 32,
+      "oldPrice": 38,
+      "badge": "Best seller",
+      "image": "/media/product-10.svg",
+      "description": "A considered magnetic phone mount for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Emergency Road Kit",
+      "slug": "emergency-road-kit",
+      "category": "accessories",
+      "price": 74,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-11.svg",
+      "description": "A considered emergency road kit for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is this a real online store?",
+      "a": "This is a storefront demo with sample products and prices. Checkout and account screens are for demonstration only."
+    },
+    {
+      "q": "Can I place an order?",
+      "a": "You can explore the cart and checkout flow, but no payment or order is submitted."
+    },
+    {
+      "q": "Are these product images and details final?",
+      "a": "No. Product names, prices, and artwork are placeholder content for this niche storefront."
+    },
+    {
+      "q": "How can I contact the store?",
+      "a": "Use the contact page to preview the form. Messages are not sent from this demo."
+    }
+  ]
+}
